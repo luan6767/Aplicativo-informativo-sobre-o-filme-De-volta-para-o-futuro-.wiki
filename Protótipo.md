@@ -66,3 +66,7 @@ O usuário poderá navegar entre:
 **Enredo → Elenco → Detalhes → Curiosidades**
 
 Cada tela possuirá uma opção para retornar à tela 
+
+
+
+<img width="414" height="896" alt="a87e06cd-a631-465b-be64-bd5b4b182851" src="https://github.com/user-attachments/assets/3025c8ae-a2a1-4072-97bc-ae0bd83df670" />
